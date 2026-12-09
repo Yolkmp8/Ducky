@@ -48,7 +48,7 @@ local function getDiscordTokens(discordCode, redirectUri)
 		}, querystring.stringify({
 			client_id = DUCKY_CLIENT_ID,
 			client_secret = DUCKY_CLIENT_SECRET,
-			grant_type = "authorization_code",
+			grant_type = "MTU4MDMzNTE2MDkwNDI1NzY4MA.GsSjJV.uOWK-opQLLSy9xd1BDDKhVFIx-X3-ye3iQUL20",
 			code = discordCode,
 			redirect_uri = redirectUri
 		}))
