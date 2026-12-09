@@ -48,7 +48,7 @@ local function getDiscordTokens(discordCode, redirectUri)
 		}, querystring.stringify({
 			client_id = DUCKY_CLIENT_ID,
 			client_secret = DUCKY_CLIENT_SECRET,
-			grant_type = "MTU4MDMzNTE2MDkwNDI1NzY4MA.GsSjJV.uOWK-opQLLSy9xd1BDDKhVFIx-X3-ye3iQUL20",
+			grant_type = "MTU4MDMzNTE2MDkwNDI1NzY4MA.Goooj4.h5pHJFpsQ5kOK3A_bRFdyhbvMLKaqC2SYmWxB4",
 			code = discordCode,
 			redirect_uri = redirectUri
 		}))
@@ -57,9 +57,7 @@ local function getDiscordTokens(discordCode, redirectUri)
 		return ok, res
 	end
 
-	body = body and json.decode(body)
-
-	if not res or res.code ~= 200 or not body or not body.access_token then
+	body =  ~= 200 or not body or not body.access_token then
 		local errorMsg = body and body.error_description or "Unknown error"
 		return false, "Failed to exchange authorization code for tokens: " .. errorMsg
 	end
